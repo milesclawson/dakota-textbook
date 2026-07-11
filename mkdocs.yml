@@ -98,6 +98,13 @@ nav:
     - Sentence Scramble: games/sentence-scramble.md
     - Tiyóšpaye Defense: games/tiyospaye-defense.md
     - Verb Builder: games/verb-builder.md
+  - Learning Graph:
+    - Introduction: learning-graph/index.md
+    - Course Description Assessment: learning-graph/course-description-assessment.md
+    - Concept List: learning-graph/concept-list.md
+    - Graph Quality Analysis: learning-graph/quality-metrics.md
+    - Concept Taxonomy: learning-graph/concept-taxonomy.md
+    - Taxonomy Distribution Report: learning-graph/taxonomy-distribution.md
   - Glossary: glossary.md
   - Resources: resources.md
   - About: about.md
