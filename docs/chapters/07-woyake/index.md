@@ -215,6 +215,16 @@ Iktómi was fooled.
 
 ---
 
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=07-woyake&title=Story%2C+Ceremony+%26+Oral+Tradition&email=miles.c.lawson%40gmail.com" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=07-woyake&title=Story%2C+Ceremony+%26+Oral+Tradition&email=miles.c.lawson%40gmail.com){ .md-button }
+
+---
+
 *[← Chapter 6: Makóčhe](../06-makoche/index.md) · [Chapter 8: Oyáte →](../08-oyate/index.md)*
 
 *[Chapter 7 Quiz](quiz.md)*

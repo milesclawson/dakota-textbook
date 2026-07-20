@@ -277,6 +277,16 @@ Use sliders to construct any Dakota number from 1 to 100 using the *wikčémna* 
 
 ---
 
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=02-otoyohi&title=Numbers%2C+Colors+%26+Descriptors&email=miles.c.lawson%40gmail.com&concepts=wikč%C3%A9mna%2C%C5%A1%C3%A1%2Ct%C3%B3%2Cst%C3%A1tive+verbs" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=02-otoyohi&title=Numbers%2C+Colors+%26+Descriptors&email=miles.c.lawson%40gmail.com){ .md-button }
+
+---
+
 *[← Chapter 1: Háu / Haŋ](../01-hau/index.md) · [Chapter 3: Wóuŋsipi →](../03-wounsipe/index.md)*
 
 *[Chapter 2 Quiz](quiz.md)*

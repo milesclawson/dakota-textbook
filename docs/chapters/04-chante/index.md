@@ -223,6 +223,16 @@ Dakota forms possessives with prefixes on the noun:
 
 ---
 
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=04-chante&title=Body%2C+Health+%26+Relationships&email=miles.c.lawson%40gmail.com" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=04-chante&title=Body%2C+Health+%26+Relationships&email=miles.c.lawson%40gmail.com){ .md-button }
+
+---
+
 *[← Chapter 3: Wóuŋsipi](../03-wounsipe/index.md) · [Chapter 5: Wóčhekiye →](../05-wochekiye/index.md)*
 
 *[Chapter 4 Quiz](quiz.md)*

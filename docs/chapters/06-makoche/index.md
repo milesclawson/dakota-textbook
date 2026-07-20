@@ -211,6 +211,16 @@ When the U.S. government took the Dakota homeland in 1851 and 1862, it took more
 
 ---
 
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=06-makoche&title=Land%2C+Seasons+%26+Directions&email=miles.c.lawson%40gmail.com" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=06-makoche&title=Land%2C+Seasons+%26+Directions&email=miles.c.lawson%40gmail.com){ .md-button }
+
+---
+
 *[← Chapter 5: Wóčhekiye](../05-wochekiye/index.md) · [Chapter 7: Wóoyake →](../07-woyake/index.md)*
 
 *[Chapter 6 Quiz](quiz.md)*

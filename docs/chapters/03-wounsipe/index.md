@@ -231,6 +231,16 @@ Learning to think in SOV order requires unlearning English habits. The exercises
 
 ---
 
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=03-wounsipe&title=Daily+Life+%26+Action+Verbs&email=miles.c.lawson%40gmail.com" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=03-wounsipe&title=Daily+Life+%26+Action+Verbs&email=miles.c.lawson%40gmail.com){ .md-button }
+
+---
+
 *[← Chapter 2: Otóiyohi](../02-otoyohi/index.md) · [Chapter 4: Čhaŋté →](../04-chante/index.md)*
 
 *[Chapter 3 Quiz](quiz.md)*

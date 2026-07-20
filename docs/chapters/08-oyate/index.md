@@ -254,6 +254,16 @@ Learning Dakota is not a neutral academic exercise. It is participation in the o
 
 ---
 
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=08-oyate&title=Nation%2C+Treaties+%26+Sovereignty&email=miles.c.lawson%40gmail.com" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=08-oyate&title=Nation%2C+Treaties+%26+Sovereignty&email=miles.c.lawson%40gmail.com){ .md-button }
+
+---
+
 *Pidámayaye — Thank you for your learning.*
 
 *Mitákuye Oyásʼiŋ.*

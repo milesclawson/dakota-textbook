@@ -196,6 +196,16 @@ The language of Dakota spirituality is also the language of resistance. When Dak
 
 ---
 
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=05-wochekiye&title=Prayer%2C+Values+%26+The+Sacred&email=miles.c.lawson%40gmail.com" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=05-wochekiye&title=Prayer%2C+Values+%26+The+Sacred&email=miles.c.lawson%40gmail.com){ .md-button }
+
+---
+
 *[← Chapter 4: Čhaŋté](../04-chante/index.md) · [Chapter 6: Makóčhe →](../06-makoche/index.md)*
 
 *[Chapter 5 Quiz](quiz.md)*
