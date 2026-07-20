@@ -171,6 +171,38 @@ The concept closest to Dakota identity is the **tiyóšpaye** — your extended 
 
 ---
 
+## Interactive MicroSims
+
+#### Diagram: Dakota Greeting Selector
+
+Practice choosing the correct gender greeting — Háu (male) or Haŋ (female).
+
+<iframe src="../../sims/greeting-selector/main.html" width="100%" height="462px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/greeting-selector/main.html){ .md-button }
+
+---
+
+#### Diagram: Očhéthi Šakówiŋ — Seven Council Fires Network
+
+Explore the Seven Council Fires and their dialect relationships. Click any node for details.
+
+<iframe src="../../sims/council-fires-network/main.html" width="100%" height="562px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/council-fires-network/main.html){ .md-button }
+
+---
+
+#### Diagram: Dakota Name Builder
+
+Type your name and origin to construct your own Dakota self-introduction.
+
+<iframe src="../../sims/name-builder/main.html" width="100%" height="502px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/name-builder/main.html){ .md-button }
+
+---
+
 ## Practice Exercises
 
 !!! example "Exercise 1 — Greeting Practice"

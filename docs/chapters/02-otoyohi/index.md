@@ -232,6 +232,38 @@ Stative verbs conjugate by inserting a personal prefix. For color verbs, the fir
 
 ---
 
+## Interactive MicroSims
+
+#### Diagram: Dakota Number Trainer
+
+Practice Dakota numbers 1–10 in Reveal Mode or Quiz Mode.
+
+<iframe src="../../sims/number-trainer/main.html" width="100%" height="522px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/number-trainer/main.html){ .md-button }
+
+---
+
+#### Diagram: Dakota Color Stative Verbs
+
+Click colored circles to see Dakota stative verbs for each color — and why colors are verbs in Dakota, not adjectives.
+
+<iframe src="../../sims/color-stative-verbs/main.html" width="100%" height="482px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/color-stative-verbs/main.html){ .md-button }
+
+---
+
+#### Diagram: Dakota Number Builder
+
+Use sliders to construct any Dakota number from 1 to 100 using the *wikčémna* system.
+
+<iframe src="../../sims/number-builder/main.html" width="100%" height="502px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/number-builder/main.html){ .md-button }
+
+---
+
 ## Self-Assessment Checklist
 
 - [ ] I can count from one to ten in Dakota without looking at notes

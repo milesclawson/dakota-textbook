@@ -98,6 +98,13 @@ nav:
     - Sentence Scramble: games/sentence-scramble.md
     - Tiyóšpaye Defense: games/tiyospaye-defense.md
     - Verb Builder: games/verb-builder.md
+  - MicroSims:
+    - Greeting Selector: sims/greeting-selector/index.md
+    - Council Fires Network: sims/council-fires-network/index.md
+    - Name Builder: sims/name-builder/index.md
+    - Number Trainer: sims/number-trainer/index.md
+    - Color Stative Verbs: sims/color-stative-verbs/index.md
+    - Number Builder: sims/number-builder/index.md
   - Learning Graph:
     - Introduction: learning-graph/index.md
     - Course Description Assessment: learning-graph/course-description-assessment.md
