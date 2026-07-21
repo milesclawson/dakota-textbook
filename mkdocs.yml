@@ -113,6 +113,8 @@ nav:
     - Graph Quality Analysis: learning-graph/quality-metrics.md
     - Concept Taxonomy: learning-graph/concept-taxonomy.md
     - Taxonomy Distribution Report: learning-graph/taxonomy-distribution.md
+    - FAQ Quality Report: learning-graph/faq-quality-report.md
+  - FAQ: faq.md
   - Glossary: glossary.md
   - Resources: resources.md
   - About: about.md
