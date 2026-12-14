@@ -36,6 +36,67 @@ Chapter 3 introduces the Dakota action verb system, daily-life vocabulary, and t
 
 ---
 
+!!! success "📋 How to Complete This Chapter — Step by Step"
+    **Follow these steps in order.** You do not need a teacher — everything you need is on this page.
+
+    **⏱ Estimated total time:** 2.5–3.5 hours (spread over ~4 weeks)
+
+    ---
+
+    **Step 1 — Prepare (5 min)**
+
+    Review vocabulary from Chapter 2 numbers and stative verbs. Skim the *Concepts Covered* list below so you know what to expect.
+
+    ---
+
+    **Step 2 — Read and Study (~90 min total, across multiple sessions)**
+
+    Work through each section in order. Do not skip ahead.
+
+    - Read and study **Section 1 — Core Action Verbs** — read every vocabulary table aloud
+    - Read and study **Section 2 — Verb Conjugation** — read every vocabulary table aloud
+    - Read and study **Section 3 — Future Tense and Negation** — read every vocabulary table aloud
+    - Read and study **Section 4 — Daily Life Vocabulary and Time** — read every vocabulary table aloud
+
+    ---
+
+    **Step 3 — Complete the Exercises (~30 min)**
+
+    - Complete **Exercise 1 — Reorder into SOV**
+    - Complete **Exercise 2 — Conjugate the Verb**
+    - Complete **Exercise 3 — Build Complete Sentences**
+
+    Write your answers on paper or in a notebook. There are sample answers in collapsible boxes below each exercise.
+
+    ---
+
+    **Step 4 — Practice Interactively (~15–20 min)**
+
+    - Play **at least one game** from the **Games** tab at the top of the page
+    - Suggested: **Flashcard Drill** for vocabulary, **Sentence Scramble** for grammar
+
+    ---
+
+    **Step 5 — Check Yourself (~10 min)**
+
+    Scroll to the **Completion Checklist** at the bottom of this page. Complete Part 1 (task list) and Part 2 (self-reflection) honestly.
+
+    ---
+
+    **Step 6 — Submit Your Exit Ticket (~2 min)**
+
+    Scroll to the **Exit Ticket** at the bottom. Rate your confidence and note anything that seemed incorrect.
+
+    ---
+
+    **Step 7 — Take the Quiz**
+
+    Go to [Quiz](quiz.md) when your checklist shows you're ready.
+
+    > **You're ready when:** you can rate yourself 🟢 or ⭐ on at least 6 of the Self-Reflection concepts.
+
+
+
 ## Introduction
 
 Every language has a "skeleton" — a basic sentence structure that everything else hangs from. In English, that skeleton is Subject-Verb-Object: *The hunter sees the deer.* In Dakota, the skeleton is Subject-Object-Verb: *The hunter the-deer sees.* This single difference restructures everything about how you build a sentence. The verb — the action, the heart of what's happening — comes at the end, like a conclusion.
@@ -218,16 +279,100 @@ Learning to think in SOV order requires unlearning English habits. The exercises
 
 ---
 
-## Self-Assessment Checklist
+## Chapter 3 Completion Checklist
 
-- [ ] I can explain Dakota SOV word order and give an example contrasting it with English SVO
-- [ ] I can conjugate *yúta* (to eat) for all six persons in the present tense
-- [ ] I can add the future suffix *-kte* correctly to any verb form
-- [ ] I can add the negation suffix *-šni* correctly, including after *-kte*
-- [ ] I know the correct order of suffixes: verb + (-kte) + (-šni)
-- [ ] I can use at least five daily life vocabulary words in sentences
-- [ ] I understand the inclusive/exclusive "we" distinction in Dakota grammar
-- [ ] I can explain the cultural and architectural significance of the word *tipi*
+Use this checklist before taking the quiz. Be honest — it's for you, not for a grade.
+
+---
+
+### Part 1 — Tasks ✅
+
+Check off each item as you complete it.
+
+**Reading & Study**
+- [ ] Read the chapter Introduction
+- [ ] Studied all Section vocabulary tables (read aloud)
+- [ ] Read all example sentences and conversations
+
+**Exercises**
+- [ ] Exercise 1 — Reorder into SOV
+- [ ] Exercise 2 — Conjugate the Verb
+- [ ] Exercise 3 — Build Complete Sentences
+
+**Practice**
+- [ ] Used at least one MicroSim or interactive element on this page
+- [ ] Played at least one game from the **Games** tab
+
+**Wrapping Up**
+- [ ] Submitted the Exit Ticket at the bottom of this page
+- [ ] Completed Part 2 and Part 3 of this checklist (below)
+
+**📌 When all boxes above are checked, you are ready to take the quiz.**
+
+---
+
+### Part 2 — Self-Reflection 🎯
+
+Rate yourself on each concept. **Circle or highlight your rating** in your notebook, or just make a mental note.
+
+| Rating | What it means |
+|--------|--------------|
+| 🔴 **Not yet** | I'm confused — I need to re-read this section |
+| 🟡 **Getting there** | I understand it but would need to look it up |
+| 🟢 **Got it** | I can do this without looking at my notes |
+| ⭐ **Can teach it** | I could explain this clearly to someone else |
+
+| Concept | My Rating |
+|---------|-----------|
+| Explain what SOV word order means and give an example | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Conjugate yá (to go) in first, second, and third person | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Form the future tense with the suffix -kte | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Form negative sentences with the suffix -šni | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Name at least 8 core daily life verbs in Dakota | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Build a complete Dakota sentence from scratch | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+
+---
+
+### Part 3 — Before You Move On 📝
+
+Write or say this aloud before moving to [Chapter 4 — Čhaŋté]:
+
+> *"The most important thing I learned in Chapter 3 — Wóuŋsipi — is ___. One thing I'm still not sure about is ___. My next step to get better at that is ___."*
+
+**What your ratings mean for next steps:**
+
+- **Mostly 🔴** → Go back and re-read those sections. Try a different game. Don't take the quiz yet.
+- **Mostly 🟡** → Do one more practice session with the Flashcard Drill or a MicroSim, then take the quiz.
+- **Mostly 🟢 or ⭐** → You're ready. Take the [Chapter 3 Quiz](quiz.md).
+
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 2 — Eating and Not Eating](../../cuisine/lessons/02-eating-and-not-eating.md)
+    - [Lesson 6 — Taking Only What We Need](../../cuisine/lessons/06-taking-only-what-we-need.md)
+    - [Lesson 10 — Tȟatȟáŋka, Tȟaȟča and Meat](../../cuisine/lessons/10-thathaka-thahca-and-meat.md)
+    - [Lesson 15 — Preserving and Storing Food](../../cuisine/lessons/15-preserving-and-storing-food.md)
+    - [Lesson 16 — In the Kitchen](../../cuisine/lessons/16-in-the-kitchen.md)
+    - [Lesson 17 — Following a Recipe](../../cuisine/lessons/17-following-a-recipe.md)
+    - [Lesson 18 — Cooking Day](../../cuisine/lessons/18-cooking-day.md)
+
+**Language objectives for this chapter:**
+
+- I can say that I eat, will eat, or will not eat a food.
+- I can say that I want food.
+- I can name a kitchen tool.
+
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=03-wounsipe&lang=Dakota&obj=say%20that%20I%20eat%2C%20will%20eat%2C%20or%20will%20not%20eat%20a%20food%7Csay%20that%20I%20want%20food%7Cname%20a%20kitchen%20tool&ais=AIS%20130%20%C2%B7%20Outcome%204&title=Daily+Life+%26+Action+Verbs&email=miles.c.lawson%40gmail.com" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=03-wounsipe&lang=Dakota&obj=say%20that%20I%20eat%2C%20will%20eat%2C%20or%20will%20not%20eat%20a%20food%7Csay%20that%20I%20want%20food%7Cname%20a%20kitchen%20tool&ais=AIS%20130%20%C2%B7%20Outcome%204&title=Daily+Life+%26+Action+Verbs&email=miles.c.lawson%40gmail.com){ .md-button }
 
 ---
 

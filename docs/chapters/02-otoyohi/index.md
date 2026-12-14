@@ -36,6 +36,67 @@ Chapter 2 introduces the Dakota number system from one to ten, a set of color te
 
 ---
 
+!!! success "📋 How to Complete This Chapter — Step by Step"
+    **Follow these steps in order.** You do not need a teacher — everything you need is on this page.
+
+    **⏱ Estimated total time:** 2–3 hours (spread over ~4 weeks)
+
+    ---
+
+    **Step 1 — Prepare (5 min)**
+
+    Review vocabulary from Chapter 1 vocabulary (greetings, emáčiyapi, tiyóšpaye). Skim the *Concepts Covered* list below so you know what to expect.
+
+    ---
+
+    **Step 2 — Read and Study (~90 min total, across multiple sessions)**
+
+    Work through each section in order. Do not skip ahead.
+
+    - Read and study **Section 1 — Numbers 1–20** — read every vocabulary table aloud
+    - Read and study **Section 2 — Colors as Stative Verbs** — read every vocabulary table aloud
+    - Read and study **Section 3 — Descriptors and Size Words** — read every vocabulary table aloud
+
+    ---
+
+    **Step 3 — Complete the Exercises (~30 min)**
+
+    - Complete **Exercise 1 — Counting Around You**
+    - Complete **Exercise 2 — Color the World**
+    - Complete **Exercise 3 — Describe and Identify**
+
+    Write your answers on paper or in a notebook. There are sample answers in collapsible boxes below each exercise.
+
+    ---
+
+    **Step 4 — Practice Interactively (~15–20 min)**
+
+    - Complete each **MicroSim** embedded at the bottom of this page
+    - Play **at least one game** from the **Games** tab at the top of the page
+    - Suggested: **Flashcard Drill** for vocabulary, **Sentence Scramble** for grammar
+
+    ---
+
+    **Step 5 — Check Yourself (~10 min)**
+
+    Scroll to the **Completion Checklist** at the bottom of this page. Complete Part 1 (task list) and Part 2 (self-reflection) honestly.
+
+    ---
+
+    **Step 6 — Submit Your Exit Ticket (~2 min)**
+
+    Scroll to the **Exit Ticket** at the bottom. Rate your confidence and note anything that seemed incorrect.
+
+    ---
+
+    **Step 7 — Take the Quiz**
+
+    Go to [Quiz](quiz.md) when your checklist shows you're ready.
+
+    > **You're ready when:** you can rate yourself 🟢 or ⭐ on at least 6 of the Self-Reflection concepts.
+
+
+
 ## Introduction
 
 When English speakers learn a new language, they often expect to find adjectives that work just like English ones — words placed before a noun that describe it. Dakota surprises students here. There are no adjectives in the traditional English sense. Instead, Dakota uses **stative verbs** — verb forms that describe a state of being — to express what English calls descriptive qualities. "Red" is not a property a horse *has*; it is a state the horse *is in*.
@@ -232,16 +293,130 @@ Stative verbs conjugate by inserting a personal prefix. For color verbs, the fir
 
 ---
 
-## Self-Assessment Checklist
+## Interactive MicroSims
 
-- [ ] I can count from one to ten in Dakota without looking at notes
-- [ ] I can form the numbers eleven through fifteen using the compound pattern
-- [ ] I understand why Dakota color words are stative verbs, not adjectives
-- [ ] I can form a correct color-noun construction: *[noun] kiŋ [color-verb]*
-- [ ] I know at least six Dakota color terms and their ceremonial associations
-- [ ] I can use *čísčila* and *tháŋka* correctly in a sentence
-- [ ] I understand the role of the diminutive suffix -la in Dakota
-- [ ] I can explain the difference between *waŋká* (elder, for people) and *kȟáŋta* (old, for objects)
+#### Diagram: Dakota Number Trainer
+
+Practice Dakota numbers 1–10 in Reveal Mode or Quiz Mode.
+
+<iframe src="../../sims/number-trainer/main.html" width="100%" height="522px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/number-trainer/main.html){ .md-button }
+
+---
+
+#### Diagram: Dakota Color Stative Verbs
+
+Click colored circles to see Dakota stative verbs for each color — and why colors are verbs in Dakota, not adjectives.
+
+<iframe src="../../sims/color-stative-verbs/main.html" width="100%" height="482px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/color-stative-verbs/main.html){ .md-button }
+
+---
+
+#### Diagram: Dakota Number Builder
+
+Use sliders to construct any Dakota number from 1 to 100 using the *wikčémna* system.
+
+<iframe src="../../sims/number-builder/main.html" width="100%" height="502px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/number-builder/main.html){ .md-button }
+
+---
+
+## Chapter 2 Completion Checklist
+
+Use this checklist before taking the quiz. Be honest — it's for you, not for a grade.
+
+---
+
+### Part 1 — Tasks ✅
+
+Check off each item as you complete it.
+
+**Reading & Study**
+- [ ] Read the chapter Introduction
+- [ ] Studied all Section vocabulary tables (read aloud)
+- [ ] Read all example sentences and conversations
+
+**Exercises**
+- [ ] Exercise 1 — Counting Around You
+- [ ] Exercise 2 — Color the World
+- [ ] Exercise 3 — Describe and Identify
+
+**Practice**
+- [ ] Used at least one MicroSim or interactive element on this page
+- [ ] Played at least one game from the **Games** tab
+
+**Wrapping Up**
+- [ ] Submitted the Exit Ticket at the bottom of this page
+- [ ] Completed Part 2 and Part 3 of this checklist (below)
+
+**📌 When all boxes above are checked, you are ready to take the quiz.**
+
+---
+
+### Part 2 — Self-Reflection 🎯
+
+Rate yourself on each concept. **Circle or highlight your rating** in your notebook, or just make a mental note.
+
+| Rating | What it means |
+|--------|--------------|
+| 🔴 **Not yet** | I'm confused — I need to re-read this section |
+| 🟡 **Getting there** | I understand it but would need to look it up |
+| 🟢 **Got it** | I can do this without looking at my notes |
+| ⭐ **Can teach it** | I could explain this clearly to someone else |
+
+| Concept | My Rating |
+|---------|-----------|
+| Count from 1 to 10 in Dakota without notes | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Form numbers 11–20 using the compound pattern | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain why color words are stative verbs, not adjectives | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Use the color-noun construction: [noun] kiŋ [color-verb] | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Name at least 6 Dakota color terms | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Use čísčila and tháŋka correctly in a sentence | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain the difference between waŋká (elder) and kȟáŋta (old object) | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+
+---
+
+### Part 3 — Before You Move On 📝
+
+Write or say this aloud before moving to [Chapter 3 — Wóuŋsipi]:
+
+> *"The most important thing I learned in Chapter 2 — Otóiyohi — is ___. One thing I'm still not sure about is ___. My next step to get better at that is ___."*
+
+**What your ratings mean for next steps:**
+
+- **Mostly 🔴** → Go back and re-read those sections. Try a different game. Don't take the quiz yet.
+- **Mostly 🟡** → Do one more practice session with the Flashcard Drill or a MicroSim, then take the quiz.
+- **Mostly 🟢 or ⭐** → You're ready. Take the [Chapter 2 Quiz](quiz.md).
+
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 1 — Naming Our Foods](../../cuisine/lessons/01-naming-our-foods.md)
+    - [Lesson 4 — Berries and Fruit](../../cuisine/lessons/04-berries-and-fruit.md)
+    - [Lesson 8 — Wamnáheza and the Three Sisters](../../cuisine/lessons/08-wamnaheza-and-the-three-sisters.md)
+    - [Lesson 10 — Tȟatȟáŋka, Tȟaȟča and Meat](../../cuisine/lessons/10-thathaka-thahca-and-meat.md)
+
+**Language objectives for this chapter:**
+
+- I can count the dishes or people at a table (1–10).
+- I can name the color of a food with a color verb.
+- I can name three foods (psíŋ, wamnáheza, hoğáŋ).
+
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=02-otoyohi&lang=Dakota&obj=count%20the%20dishes%20or%20people%20at%20a%20table%20%281%E2%80%9310%29%7Cname%20the%20color%20of%20a%20food%20with%20a%20color%20verb%7Cname%20three%20foods%20%28ps%C3%AD%C5%8B%2C%20wamn%C3%A1heza%2C%20ho%C4%9F%C3%A1%C5%8B%29&ais=AIS%20130%20%C2%B7%20Outcome%207&title=Numbers%2C+Colors+%26+Descriptors&email=miles.c.lawson%40gmail.com&concepts=wikč%C3%A9mna%2C%C5%A1%C3%A1%2Ct%C3%B3%2Cst%C3%A1tive+verbs" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=02-otoyohi&lang=Dakota&obj=count%20the%20dishes%20or%20people%20at%20a%20table%20%281%E2%80%9310%29%7Cname%20the%20color%20of%20a%20food%20with%20a%20color%20verb%7Cname%20three%20foods%20%28ps%C3%AD%C5%8B%2C%20wamn%C3%A1heza%2C%20ho%C4%9F%C3%A1%C5%8B%29&ais=AIS%20130%20%C2%B7%20Outcome%207&title=Numbers%2C+Colors+%26+Descriptors&email=miles.c.lawson%40gmail.com){ .md-button }
 
 ---
 

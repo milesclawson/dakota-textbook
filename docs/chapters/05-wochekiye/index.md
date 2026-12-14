@@ -38,6 +38,66 @@ Chapter 5 introduces the vocabulary of Dakota spiritual life — prayer, sacred 
 
 ---
 
+!!! success "📋 How to Complete This Chapter — Step by Step"
+    **Follow these steps in order.** You do not need a teacher — everything you need is on this page.
+
+    **⏱ Estimated total time:** 2–3 hours (spread over ~4 weeks)
+
+    ---
+
+    **Step 1 — Prepare (5 min)**
+
+    Review vocabulary from Chapter 4 kinship and health; Mid-Year Exam concepts. Skim the *Concepts Covered* list below so you know what to expect.
+
+    ---
+
+    **Step 2 — Read and Study (~90 min total, across multiple sessions)**
+
+    Work through each section in order. Do not skip ahead.
+
+    - Read and study **Section 1 — Sacred Vocabulary** — read every vocabulary table aloud
+    - Read and study **Section 2 — The Four Cardinal Virtues** — read every vocabulary table aloud
+    - Read and study **Section 3 — Ceremony and Material Culture** — read every vocabulary table aloud
+
+    ---
+
+    **Step 3 — Complete the Exercises (~30 min)**
+
+    - Complete **Exercise 1 — Virtue Sentences**
+    - Complete **Exercise 2 — Morpheme Breakdown**
+    - Complete **Exercise 3 — Cultural Reflection**
+
+    Write your answers on paper or in a notebook. There are sample answers in collapsible boxes below each exercise.
+
+    ---
+
+    **Step 4 — Practice Interactively (~15–20 min)**
+
+    - Play **at least one game** from the **Games** tab at the top of the page
+    - Suggested: **Flashcard Drill** for vocabulary, **Sentence Scramble** for grammar
+
+    ---
+
+    **Step 5 — Check Yourself (~10 min)**
+
+    Scroll to the **Completion Checklist** at the bottom of this page. Complete Part 1 (task list) and Part 2 (self-reflection) honestly.
+
+    ---
+
+    **Step 6 — Submit Your Exit Ticket (~2 min)**
+
+    Scroll to the **Exit Ticket** at the bottom. Rate your confidence and note anything that seemed incorrect.
+
+    ---
+
+    **Step 7 — Take the Quiz**
+
+    Go to [Quiz](quiz.md) when your checklist shows you're ready.
+
+    > **You're ready when:** you can rate yourself 🟢 or ⭐ on at least 6 of the Self-Reflection concepts.
+
+
+
 ## Introduction
 
 The word *wóčhekiye* means prayer — but the Dakota concept of prayer is broader than most English speakers expect. *Wóčhekiye* is not only formal petition to a deity. It is the ongoing practice of maintaining relationship with all that is sacred: the land, the ancestors, the living community, and the mystery that animates everything. When a Dakota elder says *Mitákuye Oyásʼiŋ*, they are not merely being polite. They are asserting an entire cosmological position: that they exist in web of relationship with all life.
@@ -183,16 +243,98 @@ The language of Dakota spirituality is also the language of resistance. When Dak
 
 ---
 
-## Self-Assessment Checklist
+## Chapter 5 Completion Checklist
 
-- [ ] I can pronounce and translate *Mitákuye Oyásʼiŋ* correctly
-- [ ] I know all four cardinal virtues in Dakota and can use them in stative verb constructions
-- [ ] I understand that *wakan* means "mysterious/sacred" — not just "spiritual" in the Western sense
-- [ ] I can name at least three ceremonial objects or practices in Dakota
-- [ ] I understand why *Wakȟáŋ Tȟáŋka* is better translated as "Great Mystery" than "Great Spirit"
-- [ ] I can describe the 1883 Code of Indian Offenses and its impact on Dakota ceremony
-- [ ] I understand *wóčhekiye* as an ongoing relational practice, not just formal petition
-- [ ] I can use the stative verb pattern to describe a person as brave, wise, generous, or loving
+Use this checklist before taking the quiz. Be honest — it's for you, not for a grade.
+
+---
+
+### Part 1 — Tasks ✅
+
+Check off each item as you complete it.
+
+**Reading & Study**
+- [ ] Read the chapter Introduction
+- [ ] Studied all Section vocabulary tables (read aloud)
+- [ ] Read all example sentences and conversations
+
+**Exercises**
+- [ ] Exercise 1 — Virtue Sentences
+- [ ] Exercise 2 — Morpheme Breakdown
+- [ ] Exercise 3 — Cultural Reflection
+
+**Practice**
+- [ ] Used at least one MicroSim or interactive element on this page
+- [ ] Played at least one game from the **Games** tab
+
+**Wrapping Up**
+- [ ] Submitted the Exit Ticket at the bottom of this page
+- [ ] Completed Part 2 and Part 3 of this checklist (below)
+
+**📌 When all boxes above are checked, you are ready to take the quiz.**
+
+---
+
+### Part 2 — Self-Reflection 🎯
+
+Rate yourself on each concept. **Circle or highlight your rating** in your notebook, or just make a mental note.
+
+| Rating | What it means |
+|--------|--------------|
+| 🔴 **Not yet** | I'm confused — I need to re-read this section |
+| 🟡 **Getting there** | I understand it but would need to look it up |
+| 🟢 **Got it** | I can do this without looking at my notes |
+| ⭐ **Can teach it** | I could explain this clearly to someone else |
+
+| Concept | My Rating |
+|---------|-----------|
+| Translate and explain Mitákuye Oyásʼiŋ | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Name and define the four Dakota values (wačháŋtognaka, ohítika, ksapá, wóčhekiye) | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Use the four values in original Dakota sentences | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain what Wakȟáŋ Tȟáŋka means and does NOT mean | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Name at least 4 ceremonial objects or practices in Dakota | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain the significance of each value in Dakota community life | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+
+---
+
+### Part 3 — Before You Move On 📝
+
+Write or say this aloud before moving to [Chapter 6 — Makóčhe]:
+
+> *"The most important thing I learned in Chapter 5 — Wóčhekiye — is ___. One thing I'm still not sure about is ___. My next step to get better at that is ___."*
+
+**What your ratings mean for next steps:**
+
+- **Mostly 🔴** → Go back and re-read those sections. Try a different game. Don't take the quiz yet.
+- **Mostly 🟡** → Do one more practice session with the Flashcard Drill or a MicroSim, then take the quiz.
+- **Mostly 🟢 or ⭐** → You're ready. Take the [Chapter 5 Quiz](quiz.md).
+
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 5 — Plants, Medicine and Offerings](../../cuisine/lessons/05-plants-medicine-and-offerings.md)
+    - [Lesson 6 — Taking Only What We Need](../../cuisine/lessons/06-taking-only-what-we-need.md)
+    - [Lesson 12 — Using the Whole Animal](../../cuisine/lessons/12-using-the-whole-animal.md)
+    - [Lesson 19 — Feasting and Hospitality](../../cuisine/lessons/19-feasting-and-hospitality.md)
+    - [Lesson 20 — Food and Ceremony](../../cuisine/lessons/20-food-and-ceremony.md)
+
+**Language objectives for this chapter:**
+
+- I can say that I will pray before a meal (wóčhekiye).
+- I can name a feast (wóhanpi).
+- I can name generosity (wačháŋtognaka) as a value of sharing food.
+
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=05-wochekiye&lang=Dakota&obj=say%20that%20I%20will%20pray%20before%20a%20meal%20%28w%C3%B3%C4%8Dhekiye%29%7Cname%20a%20feast%20%28w%C3%B3hanpi%29%7Cname%20generosity%20%28wa%C4%8Dh%C3%A1%C5%8Btognaka%29%20as%20a%20value%20of%20sharing%20food&ais=AIS%20130%20%C2%B7%20Outcome%203&title=Prayer%2C+Values+%26+The+Sacred&email=miles.c.lawson%40gmail.com" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=05-wochekiye&lang=Dakota&obj=say%20that%20I%20will%20pray%20before%20a%20meal%20%28w%C3%B3%C4%8Dhekiye%29%7Cname%20a%20feast%20%28w%C3%B3hanpi%29%7Cname%20generosity%20%28wa%C4%8Dh%C3%A1%C5%8Btognaka%29%20as%20a%20value%20of%20sharing%20food&ais=AIS%20130%20%C2%B7%20Outcome%203&title=Prayer%2C+Values+%26+The+Sacred&email=miles.c.lawson%40gmail.com){ .md-button }
 
 ---
 

@@ -62,6 +62,77 @@ The Dakota course situates the language within the broader Očhéthi Šakówiŋ 
 
 This course teaches **Dakota** (the eastern dialect), the language of the Minnesota communities.
 
+## Learning Outcomes
+
+After completing this course, students will be able to:
+
+### Remember
+
+- Recall the gender-specific greeting forms (Háu / Haŋ) and their appropriate use
+- List the numbers 1–1,000 in Dakota
+- Name the Seven Council Fires (Očhéthi Šakówiŋ) and their dialect groupings
+- Identify the Standard Dakota Orthography characters and accent marks
+- Recall the four cardinal directions in Dakota
+- Name the seven Dakota values (wačháŋtognaka, ohítika, ksapá, and others)
+- Recognize the Dakota words for seasons, body parts, family relationships, and daily activities
+- List the key events of the U.S.-Dakota War of 1862 in sequence
+
+### Understand
+
+- Explain the Subject-Object-Verb (SOV) word order of Dakota and how it differs from English
+- Describe how stative verbs function as color and quality descriptors in Dakota
+- Explain the cultural significance of the tiyóšpaye (extended family band) as the basic social unit
+- Summarize the events of the U.S.-Dakota War of 1862, the Fort Snelling imprisonment, and the Mankato executions
+- Explain the concept of Mitákuye Oyásʼiŋ (All my relations) and its worldview implications
+- Describe how the passive name construction (emáčiyapi) reflects Dakota values
+- Explain how treaty language affected Dakota land, sovereignty, and community continuity
+- Summarize the role of oral tradition (wóoyake) in Dakota cultural transmission
+
+### Apply
+
+- Introduce themselves in Dakota using name, origin, and formal closing
+- Form future tense (-kte) and negation (-šni) on Dakota verbs correctly
+- Use Dakota vocabulary to describe seasons, land, and directions in context
+- Apply the SOV sentence structure to construct original Dakota sentences
+- Use stative verbs to describe colors and qualities in Dakota
+- Count and perform basic arithmetic communication in Dakota (1–1,000)
+- Apply gender-appropriate speech forms in greeting contexts
+
+### Analyze
+
+- Compare Dakota SOV grammar to English SVO word order and explain the cognitive shift required
+- Distinguish between stative verbs and action verbs in Dakota grammar
+- Examine how the 1851 and 1858 treaties reduced Dakota land and examine the legal and cultural consequences
+- Analyze how Dakota vocabulary encodes a relational and land-based worldview
+- Compare Dakota and English name construction and explain what each reveals about cultural values
+- Analyze the role of the boarding school era in disrupting Dakota language transmission
+
+### Evaluate
+
+- Assess the significance of language revitalization efforts for Dakota communities today
+- Evaluate the impact of U.S. federal Indian policy (boarding schools, Code of Indian Offenses) on Dakota language and culture
+- Judge the role of oral tradition and ceremony in preserving cultural knowledge that was legally suppressed
+- Evaluate the ethical responsibilities of non-Dakota learners engaging with the language
+
+### Create
+
+- Compose a formal Dakota self-introduction (name, origin, closing) suitable for a community context
+- Write a short paragraph about a season or place using Dakota vocabulary and SOV structure
+- Design a short dialogue between two speakers using greetings, identity phrases, and at least one future tense sentence
+- Produce a cultural reflection connecting a language concept to a historical event or contemporary issue
+- Draft a written response to the question: "Why does Dakota language revitalization matter?"
+
+## Topics Excluded
+
+This course does NOT cover:
+
+- Lakota or Nakota dialects (cultural and political context provided, but language instruction focuses on Dakota only)
+- Advanced Dakota grammar beyond Novice High / early Intermediate Low ACTFL level
+- Writing systems other than the Standard Dakota Orthography
+- Ceremonially restricted cultural content
+- Speaking fluency beyond basic communicative phrases at the Intermediate Low threshold
+- Detailed comparative linguistics of the Siouan language family
+
 ## Grading Framework
 
 | Component | Weight |

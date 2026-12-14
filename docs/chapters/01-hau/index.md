@@ -35,6 +35,67 @@ No prior Dakota knowledge required. Review [Pronunciation Guide](../../pronuncia
 
 ---
 
+!!! success "📋 How to Complete This Chapter — Step by Step"
+    **Follow these steps in order.** You do not need a teacher — everything you need is on this page.
+
+    **⏱ Estimated total time:** 2–3 hours (spread over ~4 weeks)
+
+    ---
+
+    **Step 1 — Prepare (5 min)**
+
+    No prior content required — start fresh. Skim the *Concepts Covered* list below so you know what to expect.
+
+    ---
+
+    **Step 2 — Read and Study (~90 min total, across multiple sessions)**
+
+    Work through each section in order. Do not skip ahead.
+
+    - Read and study **Section 1 — Greetings** — read every vocabulary table aloud
+    - Read and study **Section 2 — Names & Identity** — read every vocabulary table aloud
+    - Read and study **Section 3 — Full Introduction** — read every vocabulary table aloud
+
+    ---
+
+    **Step 3 — Complete the Exercises (~30 min)**
+
+    - Complete **Exercise 1 — Greeting Practice**
+    - Complete **Exercise 2 — Write Your Introduction**
+    - Complete **Exercise 3 — Seven Council Fires Research**
+
+    Write your answers on paper or in a notebook. There are sample answers in collapsible boxes below each exercise.
+
+    ---
+
+    **Step 4 — Practice Interactively (~15–20 min)**
+
+    - Complete each **MicroSim** embedded at the bottom of this page
+    - Play **at least one game** from the **Games** tab at the top of the page
+    - Suggested: **Flashcard Drill** for vocabulary, **Sentence Scramble** for grammar
+
+    ---
+
+    **Step 5 — Check Yourself (~10 min)**
+
+    Scroll to the **Completion Checklist** at the bottom of this page. Complete Part 1 (task list) and Part 2 (self-reflection) honestly.
+
+    ---
+
+    **Step 6 — Submit Your Exit Ticket (~2 min)**
+
+    Scroll to the **Exit Ticket** at the bottom. Rate your confidence and note anything that seemed incorrect.
+
+    ---
+
+    **Step 7 — Take the Quiz**
+
+    Go to [Quiz](quiz.md) when your checklist shows you're ready.
+
+    > **You're ready when:** you can rate yourself 🟢 or ⭐ on at least 6 of the Self-Reflection concepts.
+
+
+
 ## Introduction
 
 The first thing Dakota students notice is that greetings have a gender distinction: men say **Háu**, women say **Haŋ**. This is not about hierarchy — it is about clarity and tradition in a language that encodes social relationships deeply. Both forms mean essentially the same thing: a warm acknowledgment of the person in front of you.
@@ -171,6 +232,38 @@ The concept closest to Dakota identity is the **tiyóšpaye** — your extended 
 
 ---
 
+## Interactive MicroSims
+
+#### Diagram: Dakota Greeting Selector
+
+Practice choosing the correct gender greeting — Háu (male) or Haŋ (female).
+
+<iframe src="../../sims/greeting-selector/main.html" width="100%" height="462px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/greeting-selector/main.html){ .md-button }
+
+---
+
+#### Diagram: Očhéthi Šakówiŋ — Seven Council Fires Network
+
+Explore the Seven Council Fires and their dialect relationships. Click any node for details.
+
+<iframe src="../../sims/council-fires-network/main.html" width="100%" height="562px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/council-fires-network/main.html){ .md-button }
+
+---
+
+#### Diagram: Dakota Name Builder
+
+Type your name and origin to construct your own Dakota self-introduction.
+
+<iframe src="../../sims/name-builder/main.html" width="100%" height="502px" scrolling="no"></iframe>
+
+[Open fullscreen](../../sims/name-builder/main.html){ .md-button }
+
+---
+
 ## Practice Exercises
 
 !!! example "Exercise 1 — Greeting Practice"
@@ -184,15 +277,98 @@ The concept closest to Dakota identity is the **tiyóšpaye** — your extended 
 
 ---
 
-## Self-Assessment Checklist
+## Chapter 1 Completion Checklist
 
-- [ ] Use the correct greeting for my gender (*Háu* or *Haŋ*)
-- [ ] Say thank you (*Pidámayaye*) and goodbye (*Tokhéya*)
-- [ ] Ask someone's name and introduce myself using *emáčiyapi*
-- [ ] Explain the tiyóšpaye and its role in Dakota identity
-- [ ] Name the four Dakota council fires
-- [ ] Explain the gender speech distinction in Dakota
-- [ ] Describe pre-contact Dakota political structure in AIS 112 terms
+Use this checklist before taking the quiz. Be honest — it's for you, not for a grade.
+
+---
+
+### Part 1 — Tasks ✅
+
+Check off each item as you complete it.
+
+**Reading & Study**
+- [ ] Read the chapter Introduction
+- [ ] Studied all Section vocabulary tables (read aloud)
+- [ ] Read all example sentences and conversations
+
+**Exercises**
+- [ ] Exercise 1 — Greeting Practice
+- [ ] Exercise 2 — Write Your Introduction
+- [ ] Exercise 3 — Seven Council Fires Research
+
+**Practice**
+- [ ] Used at least one MicroSim or interactive element on this page
+- [ ] Played at least one game from the **Games** tab
+
+**Wrapping Up**
+- [ ] Submitted the Exit Ticket at the bottom of this page
+- [ ] Completed Part 2 and Part 3 of this checklist (below)
+
+**📌 When all boxes above are checked, you are ready to take the quiz.**
+
+---
+
+### Part 2 — Self-Reflection 🎯
+
+Rate yourself on each concept. **Circle or highlight your rating** in your notebook, or just make a mental note.
+
+| Rating | What it means |
+|--------|--------------|
+| 🔴 **Not yet** | I'm confused — I need to re-read this section |
+| 🟡 **Getting there** | I understand it but would need to look it up |
+| 🟢 **Got it** | I can do this without looking at my notes |
+| ⭐ **Can teach it** | I could explain this clearly to someone else |
+
+| Concept | My Rating |
+|---------|-----------|
+| Use the correct greeting for my gender (Háu or Haŋ) | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Say thank you (Pidámayaye) and goodbye (Tokhéya) | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Introduce myself using emáčiyapi | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain what a tiyóšpaye is and why it matters | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Name the four Dakota Council Fires | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain the gender speech distinction in Dakota | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Describe pre-contact Dakota political structure | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+
+---
+
+### Part 3 — Before You Move On 📝
+
+Write or say this aloud before moving to [Chapter 2 — Otóiyohi]:
+
+> *"The most important thing I learned in Chapter 1 — Háu / Haŋ — is ___. One thing I'm still not sure about is ___. My next step to get better at that is ___."*
+
+**What your ratings mean for next steps:**
+
+- **Mostly 🔴** → Go back and re-read those sections. Try a different game. Don't take the quiz yet.
+- **Mostly 🟡** → Do one more practice session with the Flashcard Drill or a MicroSim, then take the quiz.
+- **Mostly 🟢 or ⭐** → You're ready. Take the [Chapter 1 Quiz](quiz.md).
+
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 1 — Naming Our Foods](../../cuisine/lessons/01-naming-our-foods.md)
+    - [Lesson 18 — Cooking Day](../../cuisine/lessons/18-cooking-day.md)
+    - [Lesson 19 — Feasting and Hospitality](../../cuisine/lessons/19-feasting-and-hospitality.md)
+    - [Lesson 27 — Our Food Story: Presenting](../../cuisine/lessons/27-our-food-story-presenting.md)
+
+**Language objectives for this chapter:**
+
+- I can greet a guest and say my name before sharing a meal.
+- I can thank someone who gives me food (pidámayaye).
+- I can name one food I could bring to a feast.
+
+## Exit Ticket
+
+Take 90 seconds to reflect on what you learned and help us improve the course.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=01-hau&lang=Dakota&obj=greet%20a%20guest%20and%20say%20my%20name%20before%20sharing%20a%20meal%7Cthank%20someone%20who%20gives%20me%20food%20%28pid%C3%A1mayaye%29%7Cname%20one%20food%20I%20could%20bring%20to%20a%20feast&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%204&title=Greetings+%26+Identity&email=miles.c.lawson%40gmail.com&concepts=H%C3%A1u%2CH%61%C5%8B%2Cemá%C4%8Diyapi%2Ctiy%C3%B3%C5%A1paye" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=01-hau&lang=Dakota&obj=greet%20a%20guest%20and%20say%20my%20name%20before%20sharing%20a%20meal%7Cthank%20someone%20who%20gives%20me%20food%20%28pid%C3%A1mayaye%29%7Cname%20one%20food%20I%20could%20bring%20to%20a%20feast&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%204&title=Greetings+%26+Identity&email=miles.c.lawson%40gmail.com){ .md-button }
 
 ---
 
