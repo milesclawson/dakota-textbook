@@ -38,6 +38,66 @@ Chapter 4 introduces Dakota vocabulary for body parts, health, emotions, and kin
 
 ---
 
+!!! success "📋 How to Complete This Chapter — Step by Step"
+    **Follow these steps in order.** You do not need a teacher — everything you need is on this page.
+
+    **⏱ Estimated total time:** 2.5–3.5 hours (spread over ~4 weeks)
+
+    ---
+
+    **Step 1 — Prepare (5 min)**
+
+    Review vocabulary from Chapter 3 verb conjugation and daily life vocab. Skim the *Concepts Covered* list below so you know what to expect.
+
+    ---
+
+    **Step 2 — Read and Study (~90 min total, across multiple sessions)**
+
+    Work through each section in order. Do not skip ahead.
+
+    - Read and study **Section 1 — Body Parts** — read every vocabulary table aloud
+    - Read and study **Section 2 — Health and Wellness** — read every vocabulary table aloud
+    - Read and study **Section 3 — Kinship Terms** — read every vocabulary table aloud
+
+    ---
+
+    **Step 3 — Complete the Exercises (~30 min)**
+
+    - Complete **Exercise 1 — Body Map**
+    - Complete **Exercise 2 — Health Sentences**
+    - Complete **Exercise 3 — Kinship Reflection**
+
+    Write your answers on paper or in a notebook. There are sample answers in collapsible boxes below each exercise.
+
+    ---
+
+    **Step 4 — Practice Interactively (~15–20 min)**
+
+    - Play **at least one game** from the **Games** tab at the top of the page
+    - Suggested: **Flashcard Drill** for vocabulary, **Sentence Scramble** for grammar
+
+    ---
+
+    **Step 5 — Check Yourself (~10 min)**
+
+    Scroll to the **Completion Checklist** at the bottom of this page. Complete Part 1 (task list) and Part 2 (self-reflection) honestly.
+
+    ---
+
+    **Step 6 — Submit Your Exit Ticket (~2 min)**
+
+    Scroll to the **Exit Ticket** at the bottom. Rate your confidence and note anything that seemed incorrect.
+
+    ---
+
+    **Step 7 — Take the Quiz**
+
+    Go to [Quiz](quiz.md) when your checklist shows you're ready.
+
+    > **You're ready when:** you can rate yourself 🟢 or ⭐ on at least 6 of the Self-Reflection concepts.
+
+
+
 ## Introduction
 
 In English, the word "sister" is one word. In Dakota, it depends on who is speaking. A woman speaking of her sister uses *čhuwítkala*. A man speaking of his sister uses *čhaŋkší*. These are not the same word — they encode two different social relationships, two different sets of responsibilities and emotional weights.
@@ -210,26 +270,95 @@ Dakota forms possessives with prefixes on the noun:
 
 ---
 
-## Self-Assessment Checklist
+## Chapter 4 Completion Checklist
 
-- [ ] I can name at least eight body parts in Dakota with correct pronunciation
-- [ ] I can form possessive body part constructions with *mi-*, *ni-*, *ta-* prefixes
-- [ ] I understand and can use the *mayázaŋ* pain construction correctly
-- [ ] I can distinguish between *čhuwítkala* (sister, female speaking) and *čhaŋkší* (sister, male speaking)
-- [ ] I know at least six kinship terms and can use them in sentences
-- [ ] I can explain why Dakota kinship terminology varies by speaker gender
-- [ ] I understand the cultural significance of *čhaŋté* (heart) as the center of Dakota selfhood
-- [ ] I can connect the colonial disruption of kinship to language loss in Dakota communities
+Use this checklist before taking the quiz. Be honest — it's for you, not for a grade.
 
 ---
+
+### Part 1 — Tasks ✅
+
+Check off each item as you complete it.
+
+**Reading & Study**
+- [ ] Read the chapter Introduction
+- [ ] Studied all Section vocabulary tables (read aloud)
+- [ ] Read all example sentences and conversations
+
+**Exercises**
+- [ ] Exercise 1 — Body Map
+- [ ] Exercise 2 — Health Sentences
+- [ ] Exercise 3 — Kinship Reflection
+
+**Practice**
+- [ ] Used at least one MicroSim or interactive element on this page
+- [ ] Played at least one game from the **Games** tab
+
+**Wrapping Up**
+- [ ] Submitted the Exit Ticket at the bottom of this page
+- [ ] Completed Part 2 and Part 3 of this checklist (below)
+
+**📌 When all boxes above are checked, you are ready to take the quiz.**
+
+---
+
+### Part 2 — Self-Reflection 🎯
+
+Rate yourself on each concept. **Circle or highlight your rating** in your notebook, or just make a mental note.
+
+| Rating | What it means |
+|--------|--------------|
+| 🔴 **Not yet** | I'm confused — I need to re-read this section |
+| 🟡 **Getting there** | I understand it but would need to look it up |
+| 🟢 **Got it** | I can do this without looking at my notes |
+| ⭐ **Can teach it** | I could explain this clearly to someone else |
+
+| Concept | My Rating |
+|---------|-----------|
+| Name at least 10 body parts in Dakota | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Form possessive body part constructions (mičháŋte = my heart) | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Express that something hurts using mayázaŋ | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Use at least 6 kinship terms correctly | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain why kinship terms change based on the speaker's gender | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Describe the role of the tiyóšpaye in health and care | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain the colonial disruption of kinship in AIS 112 terms | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+
+---
+
+### Part 3 — Before You Move On 📝
+
+Write or say this aloud before moving to [the Mid-Year Exam (Chapters 1–4)]:
+
+> *"The most important thing I learned in Chapter 4 — Čhaŋté — is ___. One thing I'm still not sure about is ___. My next step to get better at that is ___."*
+
+**What your ratings mean for next steps:**
+
+- **Mostly 🔴** → Go back and re-read those sections. Try a different game. Don't take the quiz yet.
+- **Mostly 🟡** → Do one more practice session with the Flashcard Drill or a MicroSim, then take the quiz.
+- **Mostly 🟢 or ⭐** → You're ready. Take the [Chapter 4 Quiz](quiz.md).
+
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 5 — Plants, Medicine and Offerings](../../cuisine/lessons/05-plants-medicine-and-offerings.md)
+
+**Language objectives for this chapter:**
+
+- I can name a plant medicine (pežúta).
+- I can say that a family member eats with me.
+- I can say that food or medicine helps my body.
 
 ## Exit Ticket
 
 Take 90 seconds to reflect on what you learned and help us improve the course.
 
-<iframe src="../../sims/exit-ticket/main.html?chapter=04-chante&title=Body%2C+Health+%26+Relationships&email=miles.c.lawson%40gmail.com" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+<iframe src="../../sims/exit-ticket/main.html?chapter=04-chante&lang=Dakota&obj=name%20a%20plant%20medicine%20%28pe%C5%BE%C3%BAta%29%7Csay%20that%20a%20family%20member%20eats%20with%20me%7Csay%20that%20food%20or%20medicine%20helps%20my%20body&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205&title=Body%2C+Health+%26+Relationships&email=miles.c.lawson%40gmail.com" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
 
-[Open fullscreen](../../sims/exit-ticket/main.html?chapter=04-chante&title=Body%2C+Health+%26+Relationships&email=miles.c.lawson%40gmail.com){ .md-button }
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=04-chante&lang=Dakota&obj=name%20a%20plant%20medicine%20%28pe%C5%BE%C3%BAta%29%7Csay%20that%20a%20family%20member%20eats%20with%20me%7Csay%20that%20food%20or%20medicine%20helps%20my%20body&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205&title=Body%2C+Health+%26+Relationships&email=miles.c.lawson%40gmail.com){ .md-button }
 
 ---
 

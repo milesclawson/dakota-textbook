@@ -38,6 +38,67 @@ Chapter 7 introduces the vocabulary and grammar of Dakota storytelling, oral tra
 
 ---
 
+!!! success "📋 How to Complete This Chapter — Step by Step"
+    **Follow these steps in order.** You do not need a teacher — everything you need is on this page.
+
+    **⏱ Estimated total time:** 2.5–3 hours (spread over ~4 weeks)
+
+    ---
+
+    **Step 1 — Prepare (5 min)**
+
+    Review vocabulary from Chapter 6 land and seasonal vocabulary. Skim the *Concepts Covered* list below so you know what to expect.
+
+    ---
+
+    **Step 2 — Read and Study (~90 min total, across multiple sessions)**
+
+    Work through each section in order. Do not skip ahead.
+
+    - Read and study **Section 1 — Storytelling Vocabulary** — read every vocabulary table aloud
+    - Read and study **Section 2 — Narrative Grammar** — read every vocabulary table aloud
+    - Read and study **Section 3 — An Iktómi Story Fragment** — read every vocabulary table aloud
+    - Read and study **Section 4 — Ceremony and Story** — read every vocabulary table aloud
+
+    ---
+
+    **Step 3 — Complete the Exercises (~30 min)**
+
+    - Complete **Exercise 1 — Discourse Markers**
+    - Complete **Exercise 2 — Translate the Iktómi Fragment**
+    - Complete **Exercise 3 — Create a Short Narrative**
+
+    Write your answers on paper or in a notebook. There are sample answers in collapsible boxes below each exercise.
+
+    ---
+
+    **Step 4 — Practice Interactively (~15–20 min)**
+
+    - Play **at least one game** from the **Games** tab at the top of the page
+    - Suggested: **Flashcard Drill** for vocabulary, **Sentence Scramble** for grammar
+
+    ---
+
+    **Step 5 — Check Yourself (~10 min)**
+
+    Scroll to the **Completion Checklist** at the bottom of this page. Complete Part 1 (task list) and Part 2 (self-reflection) honestly.
+
+    ---
+
+    **Step 6 — Submit Your Exit Ticket (~2 min)**
+
+    Scroll to the **Exit Ticket** at the bottom. Rate your confidence and note anything that seemed incorrect.
+
+    ---
+
+    **Step 7 — Take the Quiz**
+
+    Go to [Quiz](quiz.md) when your checklist shows you're ready.
+
+    > **You're ready when:** you can rate yourself 🟢 or ⭐ on at least 6 of the Self-Reflection concepts.
+
+
+
 ## Introduction
 
 The Dakota word *wóoyake* — story — shares a root with *oháŋka* (to tell, to narrate). In Dakota, telling a story is an action, not a transmission. The teller does not simply relay information; they perform a living relationship between the community, the ancestors, and the world as it exists right now. This is why stories required specific times, specific permissions, and specific audiences.
@@ -202,26 +263,95 @@ Iktómi was fooled.
 
 ---
 
-## Self-Assessment Checklist
+## Chapter 7 Completion Checklist
 
-- [ ] I can define *wóoyake* and explain why it is grammatically a nominalized verb
-- [ ] I know who *Iktómi* is and can describe his role in Dakota oral tradition
-- [ ] I can use at least four discourse markers correctly in a narrative context
-- [ ] I understand the function of the evidential *eyápi* in oral tradition
-- [ ] I can read the Iktómi fragment with comprehension
-- [ ] I can explain the winter telling protocol and its ecological/spiritual logic
-- [ ] I understand why the boarding school suppression of storytelling was devastating to oral tradition
-- [ ] I can explain what is meant by "oral tradition as knowledge sovereignty"
+Use this checklist before taking the quiz. Be honest — it's for you, not for a grade.
 
 ---
+
+### Part 1 — Tasks ✅
+
+Check off each item as you complete it.
+
+**Reading & Study**
+- [ ] Read the chapter Introduction
+- [ ] Studied all Section vocabulary tables (read aloud)
+- [ ] Read all example sentences and conversations
+
+**Exercises**
+- [ ] Exercise 1 — Discourse Markers
+- [ ] Exercise 2 — Translate the Iktómi Fragment
+- [ ] Exercise 3 — Create a Short Narrative
+
+**Practice**
+- [ ] Used at least one MicroSim or interactive element on this page
+- [ ] Played at least one game from the **Games** tab
+
+**Wrapping Up**
+- [ ] Submitted the Exit Ticket at the bottom of this page
+- [ ] Completed Part 2 and Part 3 of this checklist (below)
+
+**📌 When all boxes above are checked, you are ready to take the quiz.**
+
+---
+
+### Part 2 — Self-Reflection 🎯
+
+Rate yourself on each concept. **Circle or highlight your rating** in your notebook, or just make a mental note.
+
+| Rating | What it means |
+|--------|--------------|
+| 🔴 **Not yet** | I'm confused — I need to re-read this section |
+| 🟡 **Getting there** | I understand it but would need to look it up |
+| 🟢 **Got it** | I can do this without looking at my notes |
+| ⭐ **Can teach it** | I could explain this clearly to someone else |
+
+| Concept | My Rating |
+|---------|-----------|
+| Explain what wóoyake means and why it differs from 'story' | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Use at least 3 narrative discourse markers (eháŋni, héčhel, eyápi) | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain what the evidential particle eyápi signals | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Describe the role of Iktómi as a trickster figure | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Name at least 3 ceremonial objects and their significance | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain how boarding school policies targeted oral tradition | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+
+---
+
+### Part 3 — Before You Move On 📝
+
+Write or say this aloud before moving to [Chapter 8 — Oyáte]:
+
+> *"The most important thing I learned in Chapter 7 — Wóoyake — is ___. One thing I'm still not sure about is ___. My next step to get better at that is ___."*
+
+**What your ratings mean for next steps:**
+
+- **Mostly 🔴** → Go back and re-read those sections. Try a different game. Don't take the quiz yet.
+- **Mostly 🟡** → Do one more practice session with the Flashcard Drill or a MicroSim, then take the quiz.
+- **Mostly 🟢 or ⭐** → You're ready. Take the [Chapter 7 Quiz](quiz.md).
+
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 17 — Following a Recipe](../../cuisine/lessons/17-following-a-recipe.md)
+    - [Lesson 21 — Food Stories](../../cuisine/lessons/21-food-stories.md)
+
+**Language objectives for this chapter:**
+
+- I can start a short story with eháŋni … eyápi.
+- I can name a food in a story.
+- I can say that someone tells a story.
 
 ## Exit Ticket
 
 Take 90 seconds to reflect on what you learned and help us improve the course.
 
-<iframe src="../../sims/exit-ticket/main.html?chapter=07-woyake&title=Story%2C+Ceremony+%26+Oral+Tradition&email=miles.c.lawson%40gmail.com" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+<iframe src="../../sims/exit-ticket/main.html?chapter=07-woyake&lang=Dakota&obj=start%20a%20short%20story%20with%20eh%C3%A1%C5%8Bni%20%E2%80%A6%20ey%C3%A1pi%7Cname%20a%20food%20in%20a%20story%7Csay%20that%20someone%20tells%20a%20story&ais=AIS%20130%20%C2%B7%20Outcome%203&title=Story%2C+Ceremony+%26+Oral+Tradition&email=miles.c.lawson%40gmail.com" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
 
-[Open fullscreen](../../sims/exit-ticket/main.html?chapter=07-woyake&title=Story%2C+Ceremony+%26+Oral+Tradition&email=miles.c.lawson%40gmail.com){ .md-button }
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=07-woyake&lang=Dakota&obj=start%20a%20short%20story%20with%20eh%C3%A1%C5%8Bni%20%E2%80%A6%20ey%C3%A1pi%7Cname%20a%20food%20in%20a%20story%7Csay%20that%20someone%20tells%20a%20story&ais=AIS%20130%20%C2%B7%20Outcome%203&title=Story%2C+Ceremony+%26+Oral+Tradition&email=miles.c.lawson%40gmail.com){ .md-button }
 
 ---
 

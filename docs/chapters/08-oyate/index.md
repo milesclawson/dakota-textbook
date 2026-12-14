@@ -56,6 +56,67 @@ All previous chapters (1–7). Chapter 8 is the capstone unit — it draws on al
 
 ---
 
+!!! success "📋 How to Complete This Chapter — Step by Step"
+    **Follow these steps in order.** You do not need a teacher — everything you need is on this page.
+
+    **⏱ Estimated total time:** 3–4 hours (spread over ~4 weeks)
+
+    ---
+
+    **Step 1 — Prepare (5 min)**
+
+    Review vocabulary from Chapter 7 oral tradition vocabulary; End-of-Year Exam concepts. Skim the *Concepts Covered* list below so you know what to expect.
+
+    ---
+
+    **Step 2 — Read and Study (~90 min total, across multiple sessions)**
+
+    Work through each section in order. Do not skip ahead.
+
+    - Read and study **Section 1 — Nation and People Vocabulary** — read every vocabulary table aloud
+    - Read and study **Section 2 — Treaty and Historical Vocabulary** — read every vocabulary table aloud
+    - Read and study **Section 3 — The U.S.-Dakota War of 1862** — read every vocabulary table aloud
+    - Read and study **Section 4 — Sovereignty and Revitalization** — read every vocabulary table aloud
+
+    ---
+
+    **Step 3 — Complete the Exercises (~30 min)**
+
+    - Complete **Exercise 1 — Historical Sentences**
+    - Complete **Exercise 2 — The Seven Fires**
+    - Complete **Exercise 3 — Reflection: Language and Sovereignty**
+
+    Write your answers on paper or in a notebook. There are sample answers in collapsible boxes below each exercise.
+
+    ---
+
+    **Step 4 — Practice Interactively (~15–20 min)**
+
+    - Play **at least one game** from the **Games** tab at the top of the page
+    - Suggested: **Flashcard Drill** for vocabulary, **Sentence Scramble** for grammar
+
+    ---
+
+    **Step 5 — Check Yourself (~10 min)**
+
+    Scroll to the **Completion Checklist** at the bottom of this page. Complete Part 1 (task list) and Part 2 (self-reflection) honestly.
+
+    ---
+
+    **Step 6 — Submit Your Exit Ticket (~2 min)**
+
+    Scroll to the **Exit Ticket** at the bottom. Rate your confidence and note anything that seemed incorrect.
+
+    ---
+
+    **Step 7 — Take the Quiz**
+
+    Go to [Quiz](quiz.md) when your checklist shows you're ready.
+
+    > **You're ready when:** you can rate yourself 🟢 or ⭐ on at least 6 of the Self-Reflection concepts.
+
+
+
 ## Introduction
 
 The word *oyáte* means nation, people, community. It is the word the Dakota use to speak of themselves as a collective: *Dakota oyáte* — the Dakota people, the Dakota nation. The word does not mean "tribe" — that term, with its implications of primitiveness and smallness, was imposed from outside. *Oyáte* is a word of full political weight: it names a sovereign people with their own governance, their own land, their own laws, and their own relationships to the world.
@@ -234,17 +295,73 @@ Learning Dakota is not a neutral academic exercise. It is participation in the o
 
 ---
 
-## Self-Assessment Checklist
+## Chapter 8 Completion Checklist
 
-- [ ] I can define *oyáte* and explain its full political weight
-- [ ] I know the names and meanings of the Seven Council Fires (Očhéthi Šakówiŋ)
-- [ ] I can describe the key events of the U.S.-Dakota War of 1862 in historical sequence
-- [ ] I understand the significance of the December 26, 1862 Mankato executions
-- [ ] I can explain the Fort Snelling internment and the Crow Creek exile
-- [ ] I understand *wokiksuye* — remembrance — as an ongoing political act
-- [ ] I can use the historical vocabulary from this chapter in sentences
-- [ ] I can articulate what Dakota language revitalization means in the context of sovereignty
-- [ ] I understand the phrase *oyáte kiŋ wičhoni* (the nation lives) as both linguistic and political statement
+Use this checklist before taking the quiz. Be honest — it's for you, not for a grade.
+
+---
+
+### Part 1 — Tasks ✅
+
+Check off each item as you complete it.
+
+**Reading & Study**
+- [ ] Read the chapter Introduction
+- [ ] Studied all Section vocabulary tables (read aloud)
+- [ ] Read all example sentences and conversations
+
+**Exercises**
+- [ ] Exercise 1 — Historical Sentences
+- [ ] Exercise 2 — The Seven Fires
+- [ ] Exercise 3 — Reflection: Language and Sovereignty
+
+**Practice**
+- [ ] Used at least one MicroSim or interactive element on this page
+- [ ] Played at least one game from the **Games** tab
+
+**Wrapping Up**
+- [ ] Submitted the Exit Ticket at the bottom of this page
+- [ ] Completed Part 2 and Part 3 of this checklist (below)
+
+**📌 When all boxes above are checked, you are ready to take the quiz.**
+
+---
+
+### Part 2 — Self-Reflection 🎯
+
+Rate yourself on each concept. **Circle or highlight your rating** in your notebook, or just make a mental note.
+
+| Rating | What it means |
+|--------|--------------|
+| 🔴 **Not yet** | I'm confused — I need to re-read this section |
+| 🟡 **Getting there** | I understand it but would need to look it up |
+| 🟢 **Got it** | I can do this without looking at my notes |
+| ⭐ **Can teach it** | I could explain this clearly to someone else |
+
+| Concept | My Rating |
+|---------|-----------|
+| Translate and use oyáte and Očhéthi Šakówiŋ correctly | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Name the key events of the 1862 War in sequence | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain the purpose and consequences of the Mankato executions | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Use treaty vocabulary in context (mazáskaŋpi, makhóčhe, etc.) | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain what wokiksuye means and why it matters today | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| Explain the connection between language and sovereignty | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+| State why Dakota language revitalization is a political act | 🔴 &nbsp;&nbsp; 🟡 &nbsp;&nbsp; 🟢 &nbsp;&nbsp; ⭐ |
+
+---
+
+### Part 3 — Before You Move On 📝
+
+Write or say this aloud before moving to [the End-of-Year Exam (Chapters 5–8)]:
+
+> *"The most important thing I learned in Chapter 8 — Oyáte — is ___. One thing I'm still not sure about is ___. My next step to get better at that is ___."*
+
+**What your ratings mean for next steps:**
+
+- **Mostly 🔴** → Go back and re-read those sections. Try a different game. Don't take the quiz yet.
+- **Mostly 🟡** → Do one more practice session with the Flashcard Drill or a MicroSim, then take the quiz.
+- **Mostly 🟢 or ⭐** → You're ready. Take the [Chapter 8 Quiz](quiz.md).
+
 
 ---
 
@@ -254,13 +371,32 @@ Learning Dakota is not a neutral academic exercise. It is participation in the o
 
 ---
 
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 22 — Treaties and Food Rights](../../cuisine/lessons/22-treaties-and-food-rights.md)
+    - [Lesson 23 — Rations and Removal](../../cuisine/lessons/23-rations-and-removal.md)
+    - [Lesson 24 — Food at Boarding Schools](../../cuisine/lessons/24-food-at-boarding-schools.md)
+    - [Lesson 25 — Food Sovereignty](../../cuisine/lessons/25-food-sovereignty.md)
+    - [Lesson 26 — Seeds and Seed Keepers](../../cuisine/lessons/26-seeds-and-seed-keepers.md)
+    - [Lesson 27 — Our Food Story: Presenting](../../cuisine/lessons/27-our-food-story-presenting.md)
+
+**Language objectives for this chapter:**
+
+- I can say that the land is sacred and the nation holds it.
+- I can say that food was not good (wašté šni) under rations.
+- I can explain in one sentence that food connects to sovereignty.
+
 ## Exit Ticket
 
 Take 90 seconds to reflect on what you learned and help us improve the course.
 
-<iframe src="../../sims/exit-ticket/main.html?chapter=08-oyate&title=Nation%2C+Treaties+%26+Sovereignty&email=miles.c.lawson%40gmail.com" width="100%" height="420px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+<iframe src="../../sims/exit-ticket/main.html?chapter=08-oyate&lang=Dakota&obj=say%20that%20the%20land%20is%20sacred%20and%20the%20nation%20holds%20it%7Csay%20that%20food%20was%20not%20good%20%28wa%C5%A1t%C3%A9%20%C5%A1ni%29%20under%20rations%7Cexplain%20in%20one%20sentence%20that%20food%20connects%20to%20sovereignty&ais=AIS%20130%20%C2%B7%20Outcomes%202%2C%208&title=Nation%2C+Treaties+%26+Sovereignty&email=miles.c.lawson%40gmail.com" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
 
-[Open fullscreen](../../sims/exit-ticket/main.html?chapter=08-oyate&title=Nation%2C+Treaties+%26+Sovereignty&email=miles.c.lawson%40gmail.com){ .md-button }
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=08-oyate&lang=Dakota&obj=say%20that%20the%20land%20is%20sacred%20and%20the%20nation%20holds%20it%7Csay%20that%20food%20was%20not%20good%20%28wa%C5%A1t%C3%A9%20%C5%A1ni%29%20under%20rations%7Cexplain%20in%20one%20sentence%20that%20food%20connects%20to%20sovereignty&ais=AIS%20130%20%C2%B7%20Outcomes%202%2C%208&title=Nation%2C+Treaties+%26+Sovereignty&email=miles.c.lawson%40gmail.com){ .md-button }
 
 ---
 

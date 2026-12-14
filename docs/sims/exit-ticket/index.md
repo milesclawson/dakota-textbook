@@ -18,14 +18,18 @@ The widget is a single parameterized HTML file (`main.html`) embedded via `<ifra
 |-----------|---------|---------|
 | `chapter` | Chapter key for identifying feedback | `01-hau` |
 | `title` | Human-readable chapter name shown in the header | `Greetings & Identity` |
+| `lang` | Language name shown in the feedback text | `Dakota` |
+| `obj` | Language objectives, separated by `\|` | `name six foods\|say I eat` |
+| `ais` | AIS 130 label shown above the objectives | `AIS 130 · Outcome 4` |
 | `email` | Pre-fills the mailto: link for feedback submission | `teacher@school.edu` |
 
-## Four Steps (< 90 seconds)
+## Steps (< 2 minutes)
 
 1. **Confidence rating** — 5-point emoji scale (😕 → 🌟)
-2. **Accuracy check** — Did anything seem incorrect, unrecognized, or confirmed accurate?
-3. **Detail** (if flagging or confirming) — Free-text note + Dakota language background
-4. **Done** — Pre-filled email link to send feedback directly to the course teacher
+2. **Language objectives** — can-do statements tied to AIS 130 (I can / Almost / Not yet). Shown when the page passes `obj` and `ais`.
+3. **Accuracy check** — Did anything seem incorrect, unrecognized, or confirmed accurate?
+4. **Detail** (if flagging or confirming) — Free-text note + Dakota language background
+5. **Done** — Pre-filled email link to send feedback directly to the course teacher
 
 ## For Teachers
 

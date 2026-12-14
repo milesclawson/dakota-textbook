@@ -31,6 +31,10 @@ By the end of this course, students will be able to:
 | [Chapter Quizzes](chapters/01-hau/quiz.md) | 10 MC + 3 fill-in + 3 short-answer per chapter |
 | [Mid-Year Exam](exams/midyear.md) | Chapters 1–4 comprehensive exam with ACTFL rubric |
 | [End-of-Year Exam](exams/endofyear.md) | Chapters 5–8 comprehensive exam with ACTFL rubric |
+| [Indigenous Cuisine](cuisine/index.md) | 27 lessons tied to AIS 130, with language objectives on every exit ticket |
+| [Vocabulary Domains](vocabulary-domains.md) | Words grouped by real-world topic |
+| [Self-Assessment Tool](exams/self-assessment.md) | Rate your own progress each semester |
+| [For Teachers](for-teachers.md) | Running the course in a class |
 | [Games](games/index.md) | 6 interactive language games for vocabulary and grammar practice |
 | [Glossary](glossary.md) | All vocabulary with part-of-speech and chapter references |
 
