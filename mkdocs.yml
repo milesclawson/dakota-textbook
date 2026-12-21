@@ -153,6 +153,18 @@ nav:
       - "25. Food Sovereignty": cuisine/lessons/25-food-sovereignty.md
       - "26. Seeds and Seed Keepers": cuisine/lessons/26-seeds-and-seed-keepers.md
       - "27. Our Food Story: Presenting": cuisine/lessons/27-our-food-story-presenting.md
+  - Cooking Labs:
+    - Overview: cooking-labs/index.md
+    - Kitchen Routine and Safety: cooking-labs/kitchen-routine.md
+    - "Lab 1 — Simple Corn Cakes and Berry Sauce": cooking-labs/lab-01-corn-cakes-and-wozapi.md
+    - "Lab 2 — Crispy Bean Cakes": cooking-labs/lab-02-crispy-bean-cakes.md
+    - "Lab 3 — Wild Rice Pilaf with Mushrooms and Cranberries": cooking-labs/lab-03-wild-rice-pilaf.md
+    - "Lab 4 — Tatanka Truck Fried Wild Rice Bowl": cooking-labs/lab-04-fried-wild-rice-bowl.md
+    - "Lab 5 — Smoked Whitefish and White Bean Spread": cooking-labs/lab-05-smoked-whitefish-spread.md
+    - "Lab 6 — Wild Greens Pesto and Maple Dressing": cooking-labs/lab-06-wild-greens-pesto.md
+    - "Lab 7 — Sunflower Cookies and Amaranth Bites": cooking-labs/lab-07-sunflower-bites.md
+    - "Lab 8 — Maple-Sage Air-Fryer Squash and Caramelized Seed Mix": cooking-labs/lab-08-maple-sage-squash.md
+    - "Lab 9 — Cedar-Braised Beans and Three Sisters Mash": cooking-labs/lab-09-cedar-braised-beans-three-sisters.md
   - Learning Graph:
     - Introduction: learning-graph/index.md
     - Course Description Assessment: learning-graph/course-description-assessment.md
