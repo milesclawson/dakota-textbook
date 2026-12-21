@@ -121,3 +121,7 @@ This strand pairs Dakota language practice with **AIS 130 — Indigenous Cuisine
 | 25 | [Food Sovereignty](lessons/25-food-sovereignty.md) | 2 |
 | 26 | [Seeds and Seed Keepers](lessons/26-seeds-and-seed-keepers.md) | 9 |
 | 27 | [Our Food Story: Presenting](lessons/27-our-food-story-presenting.md) | 10 |
+
+## Cooking labs
+
+Students follow step-by-step directions for nine 50-minute cooking labs in the [Cooking Labs](../cooking-labs/index.md) section.
